@@ -1,5 +1,5 @@
 /**
- * Top-level build file for the standalone pure pursuit project.
+ * Top-level build file for the pure pursuit project.
  */
 
 buildscript {
