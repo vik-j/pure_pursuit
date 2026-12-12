@@ -1,0 +1,28 @@
+/**
+ * Top-level build file for the standalone pure pursuit project.
+ */
+
+buildscript {
+    ext {
+        kotlin_version = '2.4.0'
+    }
+    repositories {
+        mavenCentral()
+        google()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.7.0'
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
+    }
+}
+
+allprojects {
+    repositories {
+        mavenCentral()
+        google()
+    }
+}
+
+repositories {
+    mavenCentral()
+}
